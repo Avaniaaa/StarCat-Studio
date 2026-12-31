@@ -1,0 +1,3 @@
+*.blend binary
+*.py -text
+*.md text eol=lf
